@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pi05-overcount",
+    "model": "π₀.₅",
+    "title": "Instruction 1 + 1, repeated presses",
+    "video": "media/v5/pi05-overcount.mp4",
+    "poster": "media/v5/pi05-overcount.jpg"
+  },
+  {
+    "id": "pi05-ood-finish",
+    "model": "π₀.₅",
+    "title": "Replacement button: skips to the finish button",
+    "video": "media/v5/pi05-ood-finish.mp4",
+    "poster": "media/v5/pi05-ood-finish.jpg"
+  },
+  {
+    "id": "eventvla-hard",
+    "model": "EventVLA",
+    "title": "Button counting: incorrect sequence",
+    "video": "media/v5/eventvla-hard.mp4",
+    "poster": "media/v5/eventvla-hard.jpg"
+  },
+  {
+    "id": "eventvla-extra",
+    "model": "EventVLA",
+    "title": "A recorded button-task failure",
+    "video": "media/v5/eventvla-extra.mp4",
+    "poster": "media/v5/eventvla-extra.jpg"
+  }
+]

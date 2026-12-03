@@ -1,0 +1,74 @@
+[
+  {
+    "seconds": 0,
+    "title": "Title"
+  },
+  {
+    "seconds": 5.0,
+    "title": "Same view, different first picks"
+  },
+  {
+    "seconds": 12.167,
+    "title": "Dual sparsity"
+  },
+  {
+    "seconds": 22.867,
+    "title": "Architecture · MEM, RPA and MPE"
+  },
+  {
+    "seconds": 39.567,
+    "title": "Architecture overview"
+  },
+  {
+    "seconds": 44.067,
+    "title": "RoboTwin-MeM"
+  },
+  {
+    "seconds": 48.467,
+    "title": "RMBench"
+  },
+  {
+    "seconds": 52.267,
+    "title": "Real world"
+  },
+  {
+    "seconds": 56.667,
+    "title": "Counting with and without history"
+  },
+  {
+    "seconds": 77.8,
+    "title": "Press Button X Times"
+  },
+  {
+    "seconds": 86.8,
+    "title": "Smaller cups · OOD"
+  },
+  {
+    "seconds": 95.5,
+    "title": "Larger cups · OOD"
+  },
+  {
+    "seconds": 103.7,
+    "title": "Retry · missed lift to successful reveal"
+  },
+  {
+    "seconds": 113.6,
+    "title": "Real-robot video wall"
+  },
+  {
+    "seconds": 122.533,
+    "title": "Component ablations"
+  },
+  {
+    "seconds": 131.267,
+    "title": "Representation preservation"
+  },
+  {
+    "seconds": 136.633,
+    "title": "Counterfactual history swaps"
+  },
+  {
+    "seconds": 141.667,
+    "title": "Closing"
+  }
+]
